@@ -67,6 +67,7 @@ def total_file_size(node: dict[str, Any], ext: str | None = None) -> int:
     return total
 
 
+
 def find_first_at_least(sorted_data: list[int], target: int) -> int:
     """Return the smallest index i in [0, len(sorted_data)] such that
     sorted_data[i] >= target (or len(sorted_data) if every element is < target).
